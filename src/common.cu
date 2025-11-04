@@ -9,7 +9,9 @@
 
 #include "cuda_runtime.h"
 #include "rccl_float8.h"
-#include <hip/hip_bfloat16.h>
+// #include <hip/hip_bfloat16.h>
+#include <hip/hip_bf16.h>
+typedef  __hip_bfloat16 hip_bfloat16;
 #include "common.h"
 #include <pthread.h>
 #include <cstdio>
